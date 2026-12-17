@@ -22,7 +22,7 @@ class Solution(object):
 		self.result2=None
 		self.set_token()
 		# print(f'Token: {os.environ["AOC_SESSION"]}')
-		self.puzzle=Puzzle(year=2024, day=self.day)
+		self.puzzle=Puzzle(year=2026, day=self.day)
 		self.parser=argparse.ArgumentParser(description='AOC 2024')
 		self.parser.add_argument('-s', action='store_true', help='use the small input file')
 		self.parser.add_argument('-p', action='store_true', help='print the input')
